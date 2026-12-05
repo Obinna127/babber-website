@@ -1,0 +1,92 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--black:#10100f;--panel:#181817;--white:#f4f1eb;--muted:#aaa69e;--gold:#c49a5a;--line:rgba(255,255,255,.15)}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--black);color:var(--white);font-family:"DM Sans",sans-serif}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.site-header{height:84px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#10100f;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,255,255,.08)}
+.logo{display:flex;align-items:center;gap:12px;font-family:"Oswald",sans-serif;font-size:19px;font-weight:600;letter-spacing:1.5px}
+.logo-mark{width:37px;height:37px;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-size:14px;letter-spacing:0}
+.gold{color:var(--gold)}
+.nav{display:flex;align-items:center;gap:38px;font-size:12px;text-transform:uppercase;letter-spacing:1.2px;color:#d0cdc7}
+.nav a{transition:color .2s}.nav a:hover,.text-link:hover{color:var(--gold)}
+.nav .nav-cta{border:1px solid var(--gold);padding:13px 19px;color:var(--gold)}
+.nav-cta span,.button span{margin-left:12px}
+.menu-toggle{display:none;background:none;border:0;width:38px;height:38px;cursor:pointer}
+.menu-toggle span{display:block;width:24px;height:2px;background:var(--white);margin:5px auto}
+.hero{min-height:690px;height:calc(100vh - 84px);max-height:850px;position:relative;display:flex;align-items:center;overflow:hidden}
+.hero-image{position:absolute;inset:0;background:url("images/barber-2.jpg") center 42%/cover no-repeat;filter:grayscale(100%);transform:scale(1.02)}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,9,9,.93) 0%,rgba(9,9,9,.76) 42%,rgba(9,9,9,.13) 100%),linear-gradient(0deg,rgba(9,9,9,.5),transparent 40%)}
+.hero-content{position:relative;z-index:1;margin-left:12%;max-width:650px;padding:70px 24px 70px 0}
+.eyebrow{font-size:10px;letter-spacing:2.8px;color:var(--gold);font-weight:700;margin-bottom:24px}
+.eyebrow span{display:inline-block;width:27px;height:1px;background:var(--gold);vertical-align:middle;margin-right:10px}
+h1,h2,h3{font-family:"Oswald",sans-serif;font-weight:500}
+h1{font-size:clamp(58px,8vw,108px);line-height:.99;letter-spacing:-1px}
+h1 em,h2 em{font-style:normal;color:var(--gold)}
+.hero-copy{max-width:420px;color:#c2beb7;line-height:1.8;font-size:14px;margin:27px 0 32px}
+.hero-actions{display:flex;align-items:center;gap:30px;flex-wrap:wrap}
+.button{display:inline-flex;align-items:center;justify-content:center;padding:17px 23px;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;transition:background .2s,transform .2s}
+.button:hover{transform:translateY(-2px)}
+.button-gold{background:var(--gold);color:#15130f}
+.button-gold:hover{background:#d5ae72}
+.text-link{font-size:11px;text-transform:uppercase;letter-spacing:1.3px}
+.text-link span{color:var(--gold);margin-left:8px}
+.hero-note{margin-top:100px;font-size:9px;letter-spacing:2px;color:#c4c0b8;display:flex;align-items:center;gap:13px}
+.note-line{width:38px;height:1px;background:var(--gold)}
+.hero-index{position:absolute;right:7%;bottom:42px;font-family:"Oswald";font-size:18px}.hero-index span{color:var(--gold);padding:0 8px}
+.section-pad{padding:115px 12%}
+.intro{display:grid;grid-template-columns:.65fr 1.2fr 1fr;gap:45px;align-items:start;background:#f0ede6;color:#171614}
+.intro-label{font-size:10px;letter-spacing:1.7px;color:#77736c;padding-top:8px}
+.intro-main .eyebrow{color:#9d7740;margin-bottom:17px}
+h2{font-size:clamp(43px,5vw,67px);line-height:1.05}
+.body-copy{font-size:13px;line-height:1.9;color:#68645d;margin:24px 0}
+.under-link{display:inline-block;border-bottom:1px solid #b18b54;padding-bottom:9px;font-size:11px;text-transform:uppercase;letter-spacing:1px}
+.under-link span{color:#a77b3f;margin-left:13px}
+.intro-image-wrap{height:360px;position:relative;margin-top:8px}
+.intro-image-wrap img{filter:grayscale(100%)}
+.image-caption{position:absolute;bottom:0;left:0;background:var(--gold);color:#171614;padding:12px 15px;font-size:9px;letter-spacing:1.5px}
+.services{background:var(--panel)}
+.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:50px;gap:25px}
+.section-heading .eyebrow{margin-bottom:15px}
+.section-heading>p{font-size:12px;color:var(--muted);line-height:1.8}
+.service-list{border-top:1px solid var(--line)}
+.service-item{display:grid;grid-template-columns:65px 1fr auto;gap:22px;align-items:center;padding:27px 5px;border-bottom:1px solid var(--line)}
+.service-number{font-size:11px;color:var(--gold)}
+.service-item h3{font-size:22px;letter-spacing:.7px;margin-bottom:6px}
+.service-item p{font-size:12px;color:var(--muted);line-height:1.7}
+.service-price{font-size:12px;color:var(--gold);white-space:nowrap}
+.price-note{font-size:10px;color:#88847d;margin-top:18px}
+.gallery{background:#f0ede6;color:#171614}
+.gallery .section-heading>p{color:#77736c}
+.gallery .eyebrow{color:#9d7740}
+.gallery-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:16px}
+.gallery-grid figure{height:360px;position:relative;overflow:hidden;background:#222}
+.gallery-grid .gallery-large{height:430px}
+.gallery-grid img{filter:grayscale(100%);transition:transform .5s}
+.gallery-grid figure:hover img{transform:scale(1.05)}
+.gallery-grid figcaption{position:absolute;bottom:0;left:0;right:0;padding:35px 17px 16px;background:linear-gradient(transparent,rgba(0,0,0,.8));color:white;font-size:9px;letter-spacing:1.5px}
+.booking{min-height:510px;display:grid;grid-template-columns:1fr 1fr;background:#151514}
+.booking-image{background:url("images/barber-4.jpg") center/cover no-repeat;filter:grayscale(100%);min-height:510px}
+.booking-content{padding:90px 12%;align-self:center}
+.booking-content .eyebrow{margin-bottom:20px}
+.booking-content h2{font-size:clamp(48px,5.5vw,72px)}
+.booking-content>p:not(.eyebrow){font-size:13px;color:var(--muted);line-height:1.8;margin:22px 0 27px;max-width:340px}
+.booking-content small{display:block;color:#77736c;font-size:9px;line-height:1.6;margin-top:14px;max-width:280px}
+.footer{padding:38px 7%;display:grid;grid-template-columns:1fr 1fr auto;gap:20px;align-items:center;border-top:1px solid var(--line)}
+.footer>p,.back-top,.copyright{font-size:9px;letter-spacing:1.4px;color:#928e87}
+.back-top{color:var(--gold)}.copyright{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px;margin-top:12px}
+@media(max-width:900px){.section-pad{padding:90px 7%}.intro{grid-template-columns:.5fr 1.2fr;gap:30px}.intro-image-wrap{grid-column:2;height:300px}.hero-content{margin-left:8%}.booking-content{padding:70px 9%}}
+@media(max-width:650px){
+ .site-header{height:72px;padding:0 6%}.logo{font-size:17px}.menu-toggle{display:block;z-index:22}
+ .nav{display:none;position:absolute;top:71px;left:0;right:0;background:#151514;padding:22px 7% 28px;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line)}
+ .nav.open{display:flex}.nav a{padding:15px 0;border-bottom:1px solid rgba(255,255,255,.08)}.nav .nav-cta{margin-top:15px;text-align:center;border:1px solid var(--gold);padding:14px}
+ .hero{height:calc(100svh - 72px);min-height:620px;max-height:790px}.hero-image{background-position:57% center}.hero-shade{background:linear-gradient(90deg,rgba(9,9,9,.88),rgba(9,9,9,.42)),linear-gradient(0deg,rgba(9,9,9,.45),transparent)}
+ .hero-content{margin-left:7%;padding-right:7%;}.hero-content h1{font-size:clamp(56px,14vw,78px)}.hero-copy{font-size:13px;max-width:330px}.hero-note{margin-top:75px}.hero-index{right:7%;bottom:25px}
+ .section-pad{padding:75px 7%}.intro{display:block}.intro-label{margin-bottom:38px}.intro-main{max-width:500px}.intro-image-wrap{height:300px;margin-top:35px}
+ .section-heading{display:block;margin-bottom:35px}.section-heading>p{margin-top:17px}
+ .service-item{grid-template-columns:30px 1fr;gap:12px;padding:22px 0}.service-item h3{font-size:19px}.service-price{grid-column:2;font-size:11px}
+ .gallery-grid{grid-template-columns:1fr 1fr;gap:10px}.gallery-grid figure,.gallery-grid .gallery-large{height:245px}.gallery-grid .gallery-large{grid-column:1/-1;height:330px}
+ .booking{grid-template-columns:1fr}.booking-image{min-height:310px;height:310px}.booking-content{padding:65px 7% 75px}
+ .footer{grid-template-columns:1fr auto;padding:32px 7%}.footer>p{grid-column:1/-1;grid-row:2}.back-top{grid-column:2;grid-row:1}.copyright{grid-row:3}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
